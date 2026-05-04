@@ -1,3 +1,3 @@
-# tbcare_app
+# 2026-TBCare
 
-A new Flutter project.
+Aplikasi monitoring TBC berbasis Flutter untuk membantu pasien dalam proses pengobatan dan pemantauan kesehatan.
